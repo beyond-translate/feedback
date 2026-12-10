@@ -33,6 +33,7 @@ body:
       options:
         - 双语对照
         - 仅译文
+        - 划词翻译
         - 不确定
     validations:
       required: true
