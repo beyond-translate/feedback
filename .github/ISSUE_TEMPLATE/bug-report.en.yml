@@ -34,7 +34,7 @@ body:
         - Bilingual
         - Translated
         - Selection translation
-        - Not sure
+        - Other
     validations:
       required: true
   - type: input
