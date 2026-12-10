@@ -1,0 +1,79 @@
+name: Bug report
+description: Report missing, wrong, or broken translations, or other unexpected behaviour
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please include enough detail to reproduce the issue; if key information is missing, a maintainer will add the `needs-info` label.
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Firefox
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Extension version
+      description: Shown on the extension details page or the About page
+      placeholder: e.g. 0.9.0
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Translation mode
+      options:
+        - Bilingual
+        - Translated
+        - Selection translation
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Page URL
+      description: Remove any personal parameters; leave blank if the page is not public
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What did you see? What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or recordings
+      description: Drag and drop images into this field
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I reproduced this on the latest version
+          required: true
+        - label: I searched existing issues and this is not a duplicate
+          required: true
