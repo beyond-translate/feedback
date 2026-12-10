@@ -1,7 +1,7 @@
 name: Bug 反馈
 description: 报告漏译、错译、格式错乱、功能异常或页面兼容性问题
 title: "[Bug] "
-labels: ["bug", "needs-triage"]
+labels: ["bug / 缺陷", "needs-triage / 待评估"]
 body:
   - type: markdown
     attributes:
